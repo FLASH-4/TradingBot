@@ -1,0 +1,35 @@
+2026-04-16 04:43:02 - trading_bot - INFO - order:73 - CLI: Validating order parameters
+2026-04-16 04:43:02 - trading_bot - INFO - __init__:55 - Binance client initialized
+2026-04-16 04:43:02 - trading_bot - INFO - order:97 - CLI: Placing order
+2026-04-16 04:43:02 - trading_bot - INFO - place_order:52 - OrderManager: Placing LIMIT SELL order for 1 ETHUSDT at price 3000
+2026-04-16 04:43:02 - trading_bot - INFO - place_order:171 - Placing LIMIT order: ETHUSDT SELL 1
+2026-04-16 04:43:02 - trading_bot - INFO - _request:108 - API Request: POST /fapi/v1/order with params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '1', 'price': '3000', 'timeInForce': 'GTC', 'timestamp': 1776294782283, 'signature': '3b23e948161cbcaa94ac6d1a55cb21c1512ce0c56f7741ea142568ba05d045ae'}
+2026-04-16 04:43:02 - trading_bot - INFO - _request:112 - API Response Status: 200
+2026-04-16 04:43:02 - trading_bot - INFO - _request:120 - API Response Data: {
+  "orderId": 8645979914,
+  "symbol": "ETHUSDT",
+  "status": "NEW",
+  "clientOrderId": "70PvhWmVGO0evWxQM1qkie",
+  "price": "3000.00",
+  "avgPrice": "0.00",
+  "origQty": "1.000",
+  "executedQty": "0.000",
+  "cumQty": "0.000",
+  "cumQuote": "0.00000",
+  "timeInForce": "GTC",
+  "type": "LIMIT",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "SELL",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "LIMIT",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1776294783622
+}
+2026-04-16 04:43:02 - trading_bot - INFO - place_order:180 - Order placed successfully: 8645979914
+2026-04-16 04:43:02 - trading_bot - INFO - order:122 - CLI: Order placed successfully with ID 8645979914

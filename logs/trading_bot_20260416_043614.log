@@ -1,0 +1,10 @@
+2026-04-16 04:36:14 - trading_bot - INFO - __init__:55 - Binance client initialized
+2026-04-16 04:36:14 - trading_bot - INFO - place_order:52 - OrderManager: Placing MARKET BUY order for 0.001 BTCUSDT at price None
+2026-04-16 04:36:14 - trading_bot - INFO - place_order:171 - Placing MARKET order: BTCUSDT BUY 0.001
+2026-04-16 04:36:14 - trading_bot - INFO - place_order:180 - Order placed successfully: 123456789
+2026-04-16 04:36:14 - trading_bot - INFO - place_order:52 - OrderManager: Placing LIMIT SELL order for 1.0 ETHUSDT at price 2000.00
+2026-04-16 04:36:14 - trading_bot - INFO - place_order:171 - Placing LIMIT order: ETHUSDT SELL 1.0
+2026-04-16 04:36:14 - trading_bot - INFO - place_order:180 - Order placed successfully: 987654321
+2026-04-16 04:36:14 - trading_bot - INFO - place_order:52 - OrderManager: Placing MARKET BUY order for 0.001 INVALID at price None
+2026-04-16 04:36:14 - trading_bot - INFO - place_order:171 - Placing MARKET order: INVALID BUY 0.001
+2026-04-16 04:36:14 - trading_bot - ERROR - place_order:68 - OrderManager: Failed to place order: API Error 400: Invalid symbol

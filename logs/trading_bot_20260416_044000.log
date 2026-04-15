@@ -1,0 +1,10 @@
+2026-04-16 04:40:01 - trading_bot - INFO - order:73 - CLI: Validating order parameters
+2026-04-16 04:40:01 - trading_bot - INFO - __init__:55 - Binance client initialized
+2026-04-16 04:40:01 - trading_bot - INFO - order:97 - CLI: Placing order
+2026-04-16 04:40:01 - trading_bot - INFO - place_order:52 - OrderManager: Placing LIMIT SELL order for 1 ETHUSDT at price 2000
+2026-04-16 04:40:01 - trading_bot - INFO - place_order:171 - Placing LIMIT order: ETHUSDT SELL 1
+2026-04-16 04:40:01 - trading_bot - INFO - _request:108 - API Request: POST /fapi/v1/order with params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '1', 'price': '2000', 'timeInForce': 'GTC', 'timestamp': 1776294601031, 'signature': 'e81d76a9f68560289e11252ef6e97de02267c24bd57d669bc7cb7d756c6320b9'}
+2026-04-16 04:40:01 - trading_bot - INFO - _request:112 - API Response Status: 400
+2026-04-16 04:40:01 - trading_bot - ERROR - _request:116 - API Error 400: {"code":-4024,"msg":"Limit price can't be lower than 2240.96."}
+2026-04-16 04:40:01 - trading_bot - ERROR - place_order:68 - OrderManager: Failed to place order: API Error 400: {"code":-4024,"msg":"Limit price can't be lower than 2240.96."}
+2026-04-16 04:40:01 - trading_bot - ERROR - order:141 - CLI: API error: API Error 400: {"code":-4024,"msg":"Limit price can't be lower than 2240.96."}

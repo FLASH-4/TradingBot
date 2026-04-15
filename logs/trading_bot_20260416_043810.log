@@ -1,0 +1,35 @@
+2026-04-16 04:38:11 - trading_bot - INFO - order:73 - CLI: Validating order parameters
+2026-04-16 04:38:11 - trading_bot - INFO - __init__:55 - Binance client initialized
+2026-04-16 04:38:11 - trading_bot - INFO - order:97 - CLI: Placing order
+2026-04-16 04:38:11 - trading_bot - INFO - place_order:52 - OrderManager: Placing MARKET BUY order for 0.001 BTCUSDT at price None
+2026-04-16 04:38:11 - trading_bot - INFO - place_order:171 - Placing MARKET order: BTCUSDT BUY 0.001
+2026-04-16 04:38:11 - trading_bot - INFO - _request:108 - API Request: POST /fapi/v1/order with params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1776294491037, 'signature': 'addeb00a9be22ad1a9d58cb973998023cf606cffab8dff8d442548ec74b14c5f'}
+2026-04-16 04:38:11 - trading_bot - INFO - _request:112 - API Response Status: 200
+2026-04-16 04:38:11 - trading_bot - INFO - _request:120 - API Response Data: {
+  "orderId": 13038083998,
+  "symbol": "BTCUSDT",
+  "status": "NEW",
+  "clientOrderId": "stFYmxK2fMgbXvfE9GzbSD",
+  "price": "0.00",
+  "avgPrice": "0.00",
+  "origQty": "0.0010",
+  "executedQty": "0.0000",
+  "cumQty": "0.0000",
+  "cumQuote": "0.000000",
+  "timeInForce": "GTC",
+  "type": "MARKET",
+  "reduceOnly": false,
+  "closePosition": false,
+  "side": "BUY",
+  "positionSide": "BOTH",
+  "stopPrice": "0.00",
+  "workingType": "CONTRACT_PRICE",
+  "priceProtect": false,
+  "origType": "MARKET",
+  "priceMatch": "NONE",
+  "selfTradePreventionMode": "EXPIRE_MAKER",
+  "goodTillDate": 0,
+  "updateTime": 1776294492406
+}
+2026-04-16 04:38:11 - trading_bot - INFO - place_order:180 - Order placed successfully: 13038083998
+2026-04-16 04:38:11 - trading_bot - INFO - order:122 - CLI: Order placed successfully with ID 13038083998
